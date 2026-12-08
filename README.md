@@ -18,7 +18,6 @@ Personal portfolio of **Zihni Yavnik**, Full Stack Software Engineer.
 index.html              Turkish page
 en/index.html           English page
 icons/                  Technology logos (SVG)
-Zihni_Yavnik_CV.pdf     Downloadable resume
 ```
 
 ## Local preview
