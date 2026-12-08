@@ -191,7 +191,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 
 <section id="iletisim" class="contact rv">
 <h2>İletişim</h2>
-<form id="cform" class="cform" novalidate>
+<form id="cform" class="cform" action="https://formsubmit.co/zihniyavnik@hotmail.com" method="POST" novalidate>
+<input type="hidden" name="_next" value="https://zihniyavnik.com/?sent=1#iletisim">
+<input type="hidden" name="_subject" value="zihniyavnik.com: yeni mesaj">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
 <div class="frow">
 <label class="fld"><span>Adın</span><input name="name" type="text" autocomplete="name" required placeholder="Adın Soyadın"></label>
 <label class="fld"><span>E-postan</span><input name="email" type="email" autocomplete="email" required placeholder="ornek@mail.com"></label>
@@ -214,21 +218,18 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const f=document.getElementById('cform'),m=document.getElementById('fmsg');
 f.addEventListener('input',e=>e.target.removeAttribute('aria-invalid'));
-f.addEventListener('submit',async e=>{e.preventDefault();
+f.addEventListener('submit',e=>{
 const d=Object.fromEntries(new FormData(f));
 const bad=[];if(!d.name.trim())bad.push('name');if(!/^\S+@\S+\.\S+$/.test(d.email))bad.push('email');if(!d.message.trim())bad.push('message');
 f.querySelectorAll('input,textarea').forEach(el=>el.removeAttribute('aria-invalid'));
-if(bad.length){bad.forEach(n=>f.querySelector('[name='+n+']').setAttribute('aria-invalid','true'));f.querySelector('[name='+bad[0]+']').focus();m.className='fmsg mono err';m.textContent='Lütfen işaretli alanları kontrol et.';return}
-if(d._honey)return;
-const b=f.querySelector('.send');b.disabled=true;b.querySelector('.send-t').textContent='Gönderiliyor…';m.className='fmsg mono';m.textContent='';
-try{const r=await fetch('https://formsubmit.co/ajax/zihniyavnik@hotmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:d.name,email:d.email,message:d.message,_subject:'zihniyavnik.com: yeni mesaj — '+d.name,_template:'table',_captcha:'false'})});
-if(!r.ok)throw 0;f.reset();m.className='fmsg mono ok';m.textContent='Mesajın ulaştı, teşekkürler! En kısa sürede dönüş yapacağım.'}
-catch(_){m.className='fmsg mono err';m.innerHTML='Gönderilemedi. <a href="mailto:zihniyavnik@hotmail.com">Doğrudan e-posta at</a>.'}
-finally{b.disabled=false;b.querySelector('.send-t').textContent='Gönder'}});
+if(bad.length){e.preventDefault();bad.forEach(n=>f.querySelector('[name='+n+']').setAttribute('aria-invalid','true'));f.querySelector('[name='+bad[0]+']').focus();m.className='fmsg mono err';m.textContent='Lütfen işaretli alanları kontrol et.';return}
+const b=f.querySelector('.send');b.disabled=true;b.querySelector('.send-t').textContent='Gönderiliyor…';});
+if(new URLSearchParams(location.search).has('sent')){m.className='fmsg mono ok';m.textContent='Mesajın ulaştı, teşekkürler! En kısa sürede dönüş yapacağım.';history.replaceState(null,'',location.pathname+'#iletisim');}
 document.getElementById('tomail').addEventListener('click',e=>{e.preventDefault();
 document.getElementById('iletisim').scrollIntoView({behavior:'smooth',block:'center'});
 setTimeout(()=>{f.classList.remove('flash');void f.offsetWidth;f.classList.add('flash');f.querySelector('input[name=name]').focus({preventScroll:true})},700)});
 document.querySelectorAll('.lang a').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('lang',a.dataset.l)}catch(e){}}));
+window.addEventListener('pageshow',()=>{const b=f.querySelector('.send');b.disabled=false;b.querySelector('.send-t').textContent='Gönder'});
 document.getElementById('y').textContent=new Date().getFullYear();
 </script>
 </body>
