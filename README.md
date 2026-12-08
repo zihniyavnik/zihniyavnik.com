@@ -30,4 +30,4 @@ python3 -m http.server 8000
 
 ## Deploy
 
-Upload the folder in Cloudflare Pages (Workers & Pages → zihniyavnik → Create deployment), or connect this repository to the Pages project for automatic deploys on every push.
+This repository is connected to the Cloudflare Pages project `zihniyavnik-com`. Every push to `main` is built and deployed to [zihniyavnik.com](https://zihniyavnik.com) automatically; no build command is needed.
