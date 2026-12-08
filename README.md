@@ -2,12 +2,12 @@
 
 Personal portfolio of **Zihni Yavnik**, Full Stack Software Engineer.
 
-🔗 Live: [zihniyavnik.com](https://zihniyavnik.com) · English: [zihniyavnik.com/en](https://zihniyavnik.com/en/)
+🔗 Live: [zihniyavnik.com](https://zihniyavnik.com) · Türkçe: [zihniyavnik.com/tr](https://zihniyavnik.com/tr/)
 
 ## Stack
 
 - Plain HTML, CSS and vanilla JavaScript, no build step
-- Turkish (`/`) and English (`/en/`) pages; visitors whose browser is not Turkish are sent to `/en/` on first visit
+- English (`/`, default) and Turkish (`/tr/`) pages with a language switch; old `/en/` links redirect to `/`
 - Contact form delivered by email through [FormSubmit](https://formsubmit.co)
 - Technology icons from [Devicon](https://devicon.dev) (MIT)
 - Hosted on [Cloudflare Pages](https://pages.cloudflare.com)
@@ -15,8 +15,9 @@ Personal portfolio of **Zihni Yavnik**, Full Stack Software Engineer.
 ## Structure
 
 ```
-index.html              Turkish page
-en/index.html           English page
+index.html              English page (default)
+tr/index.html           Turkish page
+_redirects              /en/ -> / redirects
 icons/                  Technology logos (SVG)
 ```
 
