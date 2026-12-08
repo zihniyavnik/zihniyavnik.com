@@ -7,6 +7,13 @@
 <meta name="description" content="Zihni Yavnik: full stack software engineer building enterprise products with .NET Core, Angular and Vue.js.">
 <meta property="og:title" content="Zihni Yavnik">
 <meta property="og:description" content="Turning complex business processes into simple, fast software.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://zihniyavnik.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://zihniyavnik.com/og.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:url" content="https://zihniyavnik.com/en/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A0A0B'/%3E%3Cpath d='M4 16 C7 8 10 8 13 16 S19 24 22 16 L22 10 L28 10' fill='none' stroke='%236E8BFF' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="alternate" hreflang="tr" href="https://zihniyavnik.com/">
@@ -23,37 +30,37 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:Geist,system-ui,s
 a{color:var(--fg);text-decoration:none}
 .mono{font-family:'Geist Mono',monospace}
 #spot{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(520px circle at var(--mx,50%) var(--my,30%),rgba(110,139,255,.16),transparent 70%)}
-.lang{position:fixed;top:18px;right:18px;z-index:10;display:flex;gap:2px;padding:4px;border:1px solid var(--line);border-radius:999px;background:rgba(17,17,20,.75);backdrop-filter:blur(8px);font-size:12px}
-.lang a{padding:6px 11px;border-radius:999px;color:var(--mut);transition:color .2s,background .2s}.lang a:hover{color:var(--fg)}.lang a.on{background:var(--acc);color:#0A0A0B}
-.hero{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 24px 200px;gap:28px}
+.lang{position:fixed;top:18px;right:18px;z-index:10;display:flex;gap:2px;padding:4px;border:1px solid var(--line);border-radius:999px;background:rgba(17,17,20,.9);backdrop-filter:blur(10px);font-size:12px}
+.lang a{padding:10px 14px;border-radius:999px;color:var(--mut);transition:color .2s,background .2s}.lang a:hover{color:var(--fg)}.lang a.on{background:var(--acc);color:#0A0A0B}
+.hero{position:relative;z-index:1;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 24px 200px;gap:28px}
 .label{margin:0;font-size:13px;letter-spacing:.12em;color:var(--mut)}
-h1{margin:0;font-size:clamp(56px,11vw,132px);font-weight:600;line-height:.95;letter-spacing:-.055em}
+h1{margin:0;font-size:clamp(44px,11vw,132px);font-weight:600;line-height:.95;letter-spacing:-.055em}
 .lead{margin:0;max-width:520px;font-size:19px;line-height:1.6;color:var(--mut)}
 .links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;font-size:15px}
-.lk{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border:1px solid var(--line);border-radius:999px;background:rgba(17,17,20,.7);backdrop-filter:blur(6px);transition:transform .25s,border-color .25s,box-shadow .25s,color .25s}
+.lk{display:inline-flex;align-items:center;gap:9px;padding:13px 18px;border:1px solid var(--line);border-radius:999px;background:rgba(17,17,20,.7);backdrop-filter:blur(6px);transition:transform .25s,border-color .25s,box-shadow .25s,color .25s}
 .lk svg{width:18px;height:18px;flex:none;transition:transform .3s}
 .lk .st{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.lk .fl{fill:currentColor}
 .lk:hover{transform:translateY(-3px);border-color:var(--acc);color:#fff;box-shadow:0 12px 30px -14px var(--acc)}.lk:hover svg{transform:scale(1.15)}
 .lk-acc{background:var(--acc);border-color:var(--acc);color:#0A0A0B;font-weight:500}.lk-acc:hover{color:#0A0A0B}
 .wave{position:absolute;left:0;bottom:60px;width:100%;height:200px}
-.hint{position:absolute;bottom:12px;font-size:12px;color:var(--mut);padding:12px}
+.hint{position:absolute;bottom:8px;font-size:12px;color:var(--mut);padding:14px 18px}
 main{position:relative;z-index:1;max-width:640px;margin:0 auto;padding:64px 24px 72px;display:flex;flex-direction:column;gap:72px}
-section h2{margin:0 0 8px;font-family:'Geist Mono',monospace;font-size:13px;font-weight:400;color:var(--mut)}
+section h2{margin:0 0 14px;font-family:Geist,system-ui,sans-serif;font-size:22px;font-weight:600;letter-spacing:-.02em;color:var(--fg)}
 .list{display:flex;flex-direction:column;gap:8px}
 .row{display:flex;flex-direction:column;gap:6px;padding:18px 16px;margin:0 -16px;border-radius:12px;transition:background .25s,transform .25s}
 .row:hover{background:#151518;transform:translateX(4px)}
 .row-top{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
 .row-title{font-size:18px;font-weight:500}
-.row-kind{font-size:12px;color:var(--mut);white-space:nowrap}
+.row-kind{font-size:13px;color:var(--mut);white-space:nowrap}
 .row-desc{font-size:15px;line-height:1.6;color:var(--mut)}
-.ar{display:inline-block;color:#71717A;transition:transform .25s,color .25s}
+.ar{display:inline-block;color:#8B8B95;transition:transform .25s,color .25s}
 .row:hover .ar{transform:translateX(4px);color:var(--acc)}
 .tl{list-style:none;margin:0;padding:0 0 0 20px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:32px}
 .tl-item{position:relative;display:flex;flex-direction:column;gap:6px}
 .tl-item::before{content:"";position:absolute;left:-25px;top:6px;width:9px;height:9px;border-radius:50%;background:#3F3F46}
 .tl-item.now::before{background:var(--acc);box-shadow:0 0 0 4px rgba(110,139,255,.2),0 0 14px var(--acc);animation:pulse 2s ease-in-out infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 8px rgba(110,139,255,0),0 0 14px var(--acc)}}
-.tl-date{font-size:12px;color:var(--mut)}
+.tl-date{font-size:13px;color:var(--mut)}
 .tl-role{margin:0;font-size:17px;font-weight:500}
 .tl-desc{margin:4px 0 0;font-size:15px;line-height:1.6;color:var(--mut)}
 .prj{margin-top:14px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#111114}
@@ -87,7 +94,7 @@ section h2{margin:0 0 8px;font-family:'Geist Mono',monospace;font-size:13px;font
 .frow{display:flex;flex-wrap:wrap;gap:14px}.frow .fld{flex:1 1 200px}
 .fld{display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--mut)}
 .fld input,.fld textarea{font:inherit;font-size:15px;color:var(--fg);background:#0A0A0B;border:1px solid var(--line);border-radius:12px;padding:13px 14px;outline:none;resize:vertical;transition:border-color .25s,box-shadow .25s}
-.fld input::placeholder,.fld textarea::placeholder{color:#5A5A63}
+.fld input::placeholder,.fld textarea::placeholder{color:#7C7C86}
 .fld input:focus,.fld textarea:focus{border-color:var(--acc);box-shadow:0 0 0 4px rgba(110,139,255,.15)}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .fbar{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
@@ -112,6 +119,13 @@ section h2{margin:0 0 8px;font-family:'Geist Mono',monospace;font-size:13px;font
 .bob{animation:bob 1.8s ease-in-out infinite}
 .shine{background:linear-gradient(100deg,var(--fg) 40%,var(--acc) 50%,var(--fg) 60%) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.lk:focus-visible,.send:focus-visible,.lang a:focus-visible{border-radius:999px}.cv:focus-visible{border-radius:16px}
+.fld input[aria-invalid=true],.fld textarea[aria-invalid=true]{border-color:#F87171;box-shadow:0 0 0 4px rgba(248,113,113,.15)}
+.fmsg a{color:inherit;text-decoration:underline}
+.wave use{vector-effect:non-scaling-stroke}
+.pill{background:#16161A}.pill img{filter:brightness(1.25) saturate(1.1)}
+.label{text-wrap:balance}
 @media(max-width:600px){.lead{font-size:17px}.cform{display:flex;flex-direction:column;gap:14px;padding:24px;border:1px solid var(--line);border-radius:18px;background:#0F0F12}
 .frow{display:flex;flex-wrap:wrap;gap:14px}.frow .fld{flex:1 1 200px}
 .fld{display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--mut)}
@@ -126,9 +140,10 @@ section h2{margin:0 0 8px;font-family:'Geist Mono',monospace;font-size:13px;font
 .send:disabled{opacity:.6;cursor:wait;transform:none}
 .fmsg{margin:0;font-size:13px;color:var(--mut)}.fmsg.ok{color:#4ADE80}.fmsg.err{color:#F87171}
 .alt{margin:0;font-size:15px;color:var(--mut)}
-.big{font-size:32px}.wave{height:120px;bottom:70px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.big{font-size:32px}.wave{width:180%;left:-40%;height:140px;bottom:70px}.lang{position:absolute;top:12px;right:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <div id="spot" aria-hidden="true"></div>
@@ -157,12 +172,12 @@ section h2{margin:0 0 8px;font-family:'Geist Mono',monospace;font-size:13px;font
 <section id="experience" class="rv">
 <h2>Experience</h2>
 <ol class="tl">
-<li class="tl-item now"><span class="tl-date mono">2022 — Present · İzmir, remote</span><div><p class="tl-role">Software Specialist (Full Stack) · <span class="acc">SabancıDx</span></p><p class="tl-desc">Full stack development on two enterprise products within Scrum teams.</p>
-<div class="prj"><p class="prj-name">Edoksis <span class="mono">.NET Framework MVC · Angular · MSSQL · MongoDB</span></p><p class="tl-desc">An e-document platform that integrates e-Invoice, e-Archive and e-Dispatch documents with the Turkish Revenue Administration (GİB), processing high-volume transactional data.</p></div>
-<div class="prj"><p class="prj-name">TimeX <span class="mono">.NET Core · Vue.js · PostgreSQL</span></p><p class="tl-desc">An enterprise timesheet and workforce management platform: API development, UI, system integration and performance optimization.</p></div>
+<li class="tl-item now"><span class="tl-date mono">2022 — Present · İzmir, remote</span><div><h3 class="tl-role">Software Specialist (Full Stack) · <span class="acc">SabancıDx</span></h3><p class="tl-desc">Full stack development on two enterprise products within Scrum teams.</p>
+<div class="prj"><h3 class="prj-name">Edoksis <span class="mono">.NET Framework MVC · Angular · MSSQL · MongoDB</span></h3><p class="tl-desc">An e-document platform that integrates e-Invoice, e-Archive and e-Dispatch documents with the Turkish Revenue Administration (GİB), processing high-volume transactional data.</p></div>
+<div class="prj"><h3 class="prj-name">TimeX <span class="mono">.NET Core · Vue.js · PostgreSQL</span></h3><p class="tl-desc">An enterprise timesheet and workforce management platform: API development, UI, system integration and performance optimization.</p></div>
 <ul class="hl"><li>Optimized slow SQL queries and reports, noticeably reducing page load times.</li><li>Owned the development of the TimeX approval workflow module end to end.</li></ul></div></li>
-<li class="tl-item"><span class="tl-date mono">2022</span><div><p class="tl-role">Software Engineer Intern · SabancıDx</p><p class="tl-desc">Contributed to .NET Core backend and Vue.js frontend development on the TimeX team, working in Scrum.</p></div></li>
-<li class="tl-item"><span class="tl-date mono">2021</span><div><p class="tl-role">Software Engineer · Asotech Otomasyon</p><p class="tl-desc">Built desktop form applications and HMI interfaces with C#.</p></div></li>
+<li class="tl-item"><span class="tl-date mono">2022</span><div><h3 class="tl-role">Software Engineer Intern · SabancıDx</h3><p class="tl-desc">Contributed to .NET Core backend and Vue.js frontend development on the TimeX team, working in Scrum.</p></div></li>
+<li class="tl-item"><span class="tl-date mono">2021</span><div><h3 class="tl-role">Software Engineer · Asotech Otomasyon</h3><p class="tl-desc">Built desktop form applications and HMI interfaces with C#.</p></div></li>
 </ol>
 </section>
 
@@ -179,7 +194,7 @@ section h2{margin:0 0 8px;font-family:'Geist Mono',monospace;font-size:13px;font
 
 <section id="education" class="rv">
 <h2>Education</h2>
-<div class="edu"><div><p class="tl-role">B.Sc. Electrical and Electronics Engineering</p><p class="tl-desc">Süleyman Demirel University, Isparta</p></div><span class="tl-date mono">2014 — 2020</span></div>
+<div class="edu"><div><h3 class="tl-role">B.Sc. Electrical and Electronics Engineering</h3><p class="tl-desc">Süleyman Demirel University, Isparta</p></div><span class="tl-date mono">2014 — 2020</span></div>
 </section>
 
 <section id="cv" class="rv">
@@ -222,17 +237,20 @@ section h2{margin:0 0 8px;font-family:'Geist Mono',monospace;font-size:13px;font
 <script>
 const s=document.getElementById('spot');
 window.addEventListener('pointermove',e=>{s.style.setProperty('--mx',e.clientX+'px');s.style.setProperty('--my',e.clientY+'px')},{passive:true});
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.05});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const f=document.getElementById('cform'),m=document.getElementById('fmsg');
+f.addEventListener('input',e=>e.target.removeAttribute('aria-invalid'));
 f.addEventListener('submit',async e=>{e.preventDefault();
 const d=Object.fromEntries(new FormData(f));
-if(!d.name.trim()||!/^\S+@\S+\.\S+$/.test(d.email)||!d.message.trim()){m.className='fmsg mono err';m.textContent='Please fill in all fields.';return}
+const bad=[];if(!d.name.trim())bad.push('name');if(!/^\S+@\S+\.\S+$/.test(d.email))bad.push('email');if(!d.message.trim())bad.push('message');
+f.querySelectorAll('input,textarea').forEach(el=>el.removeAttribute('aria-invalid'));
+if(bad.length){bad.forEach(n=>f.querySelector('[name='+n+']').setAttribute('aria-invalid','true'));f.querySelector('[name='+bad[0]+']').focus();m.className='fmsg mono err';m.textContent='Please check the highlighted fields.';return}
 if(d._honey)return;
 const b=f.querySelector('.send');b.disabled=true;b.querySelector('.send-t').textContent='Sending…';m.className='fmsg mono';m.textContent='';
 try{const r=await fetch('https://formsubmit.co/ajax/zihniyavnik@hotmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:d.name,email:d.email,message:d.message,_subject:'zihniyavnik.com (EN): new message — '+d.name,_template:'table',_captcha:'false'})});
 if(!r.ok)throw 0;f.reset();m.className='fmsg mono ok';m.textContent='Message received, thank you! I will get back to you soon.'}
-catch(_){m.className='fmsg mono err';m.textContent='Could not send. Please email me directly.'}
+catch(_){m.className='fmsg mono err';m.innerHTML='Could not send. <a href="mailto:zihniyavnik@hotmail.com">Email me directly</a>.'}
 finally{b.disabled=false;b.querySelector('.send-t').textContent='Send'}});
 document.getElementById('tomail').addEventListener('click',e=>{e.preventDefault();
 document.getElementById('contact').scrollIntoView({behavior:'smooth',block:'center'});
