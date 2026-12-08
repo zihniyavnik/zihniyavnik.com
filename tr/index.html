@@ -188,17 +188,17 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 
 <section id="iletisim" class="contact rv">
 <h2>İletişim</h2>
-<form id="cform" class="cform" action="https://formsubmit.co/zihniyavnik@hotmail.com" method="POST" novalidate>
-<input type="hidden" name="_next" value="https://zihniyavnik.com/tr/?sent=1#iletisim">
-<input type="hidden" name="_subject" value="zihniyavnik.com: yeni mesaj">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
+<form id="cform" class="cform" action="https://api.web3forms.com/submit" method="POST" novalidate>
+<input type="hidden" name="access_key" value="2e989bcb-2028-4782-8216-bda76e2b25ae">
+<input type="hidden" name="subject" value="zihniyavnik.com: yeni mesaj">
+<input type="hidden" name="from_name" value="zihniyavnik.com">
+<input type="hidden" name="redirect" value="https://zihniyavnik.com/tr/?sent=1#iletisim">
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div class="frow">
 <label class="fld"><span>Adın</span><input name="name" type="text" autocomplete="name" required placeholder="Adın Soyadın"></label>
 <label class="fld"><span>E-postan</span><input name="email" type="email" autocomplete="email" required placeholder="ornek@mail.com"></label>
 </div>
 <label class="fld"><span>Mesajın</span><textarea name="message" rows="5" required placeholder="Merhaba Zihni, ..."></textarea></label>
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div class="fbar">
 <button type="submit" class="send"><span class="send-t">Gönder</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m0 0-5-5m5 5-5 5"/></svg></button>
 <p id="fmsg" class="fmsg mono" role="status" aria-live="polite"></p>
